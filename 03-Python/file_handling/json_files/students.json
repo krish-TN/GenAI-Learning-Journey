@@ -1,0 +1,46 @@
+{
+    "students": [
+        {
+            "name": "krishna",
+            "id": 7,
+            "course": "genai"
+        },
+        {
+            "name": "kumar",
+            "id": 72,
+            "course": "ai"
+        },
+        {
+            "name": "kanna",
+            "id": 23,
+            "course": "ml"
+        },
+        {
+            "name": "kaviyan",
+            "id": 16,
+            "course": "dl"
+        }
+    ],
+    "staffs": [
+        {
+            "name": "Einstin",
+            "id": 101,
+            "course": "genai"
+        },
+        {
+            "name": "Ramanujam",
+            "id": 102,
+            "course": "ai"
+        },
+        {
+            "name": "Abdul kalam",
+            "id": 103,
+            "course": "ml"
+        },
+        {
+            "name": "John",
+            "id": 104,
+            "course": "dl"
+        }
+    ]
+}

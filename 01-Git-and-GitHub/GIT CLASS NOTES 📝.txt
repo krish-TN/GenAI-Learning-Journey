@@ -1,0 +1,197 @@
+GIT CLASS NOTES 📝
+
+Today we learned some basic Git commands and how to upload our project to GitHub.
+
+git --version
+
+Command: git --version
+
+First we check whether Git is installed or not.
+It shows which version of Git we are using.
+git init
+
+Command: git init
+
+This command is used to start Git in our project folder.
+After this, Git starts tracking our project.
+git status
+
+Command: git status
+
+This command shows what is happening inside our project.
+It tells which files are added, modified or not added.
+mkdir git-practice
+
+Command: mkdir git-practice
+
+mkdir means create a new folder.
+Here we created a folder called git-practice.
+cd git-practice/
+
+Command: cd git-practice/
+
+cd means change directory.
+This command takes us inside the git-practice folder.
+touch file1.txt
+
+Command: touch file1.txt
+
+This creates a new empty file.
+Here the file name is file1.txt.
+ls
+
+Command: ls
+
+It shows all files inside our current folder.
+We use this to check whether our files are created or not.
+Create multiple files
+
+Command: touch file2.txt file3.txt file4.txt file5.txt
+
+Instead of creating files one by one, we can create many files using one command.
+Here we created 4 files.
+git add file1.txt
+
+Command: git add file1.txt
+
+Now we are adding file1.txt to the staging area.
+Simply, we are telling Git that we want to save this file in our next commit.
+git commit -m "first commit"
+
+Command: git commit -m "first commit"
+
+Commit means saving our changes in Git.
+-m is used to write a small message.
+Here our message is first commit.
+who
+
+Command: who
+
+This command shows who is currently logged in to the system.
+It is a normal Linux command, not a Git command.
+Set Git email
+
+Command: git config --global user.email "learncs2023@gmail.com"
+
+Here we are setting our email ID in Git.
+Git uses this email when we make commits.
+--global means we don't need to set it again for every project.
+Set Git username
+
+Command: git config --global user.name "Krishstudio2"
+
+This command sets our username.
+Git shows this name as the author of our commits.
+
+NOTE: Correct spelling is --global. Don't type --gobal.
+
+git log
+
+Command: git log
+
+This shows all our previous commits.
+We can see who committed and when they committed.
+git log --oneline
+
+Command: git log --oneline
+
+Same as git log, but in a short format.
+Easy to check our commit history.
+git branch
+
+Command: git branch
+
+This shows how many branches are available in our project.
+The * symbol shows which branch we are currently using.
+git branch new_branch
+
+Command: git branch new_branch
+
+This creates a new branch called new_branch.
+But it will not switch automatically.
+git switch new_branch
+
+Command: git switch new_branch
+
+This command takes us to the new_branch.
+Now we are working inside that branch.
+git switch -c second_branch
+
+Command: git switch -c second_branch
+
+This command creates a new branch and switches to it at the same time.
+No need to type two separate commands.
+history
+
+Command: history
+
+This shows all the commands we typed previously in the terminal.
+Useful when we forget commands.
+git add .
+
+Command: git add .
+
+Dot means all eligible files and changes in the current folder.
+Instead of adding each file separately, we can add everything using this command.
+git branch -M main
+
+Command: git branch -M main
+
+This changes our current branch name to main.
+Usually GitHub projects use main as the default branch name.
+Connect Git with GitHub
+
+Command: git remote add origin https://github.com/Krishstudio2/first-repo
+
+Now we are connecting our local project with GitHub.
+origin is just a name given to our GitHub repository.
+The URL is our GitHub repository link.
+git push -u origin main
+
+Command: git push -u origin main
+
+Finally, we are uploading our project to GitHub.
+origin means our GitHub repository.
+main means the branch we are uploading.
+-u remembers the connection for future pushes.
+
+After this, we can simply type:
+
+git push
+
+history
+
+Command: history
+
+Again we use history to see all the commands we used.
+WHAT I UNDERSTOOD TODAY
+
+Git = Used to track our project changes.
+
+GitHub = Used to store our project online.
+
+git init = Start Git.
+
+git add = Select files.
+
+git commit = Save changes.
+
+git push = Upload files to GitHub.
+
+git branch = Create separate working branches.
+
+git switch = Move from one branch to another.
+
+git log = Check old commits.
+
+git status = Check current project status.
+
+MY DOUBT / IMPORTANT POINT
+
+One simple flow to remember:
+
+git init | git add . | git commit -m "message" | git remote add origin URL | git push -u origin main
+
+That's it. This is what we practised in today's Git class.
+
+END OF TODAY'S CLASS 😎
